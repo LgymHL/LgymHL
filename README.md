@@ -107,7 +107,7 @@ Tenho curiosidade por:
 <td align="center" width="50%">
 
 <!-- TROQUE: print do portfólio (sugestão: 400x250) -->
-<img src="https://placehold.co/400x250/1b1b2f/7c5cff?text=PRINT+DO+PORTFOLIO" alt="Portfólio" width="100%">
+<img src="Print do Portifólio.png" alt="Portfólio" width="100%">
 
 ### Portfólio
 
