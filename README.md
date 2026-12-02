@@ -119,7 +119,7 @@ Site pessoal em JavaScript puro, com 6 temas, formulário de contato e lista de 
 <td align="center" width="50%">
 
 <!-- TROQUE: print da Pokédex (sugestão: 400x250) -->
-<img src="https://placehold.co/400x250/1b1b2f/7c5cff?text=PRINT+DA+POKEDEX" alt="Pokédex e CEP" width="100%">
+<img src="Print do Pokédex.png" alt="Pokédex e CEP" width="100%">
 
 ### Pokédex e buscador de CEP
 
