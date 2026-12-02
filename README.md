@@ -1,10 +1,3 @@
-<!--
-  COMO SUBSTITUIR AS IMAGENS QUE FALTAM
-  Procure por "TROQUE" neste arquivo. Os quadrados cinza dos prints dos projetos
-  ainda são de marcação. Troque o endereço dentro de src="..." pelo da sua imagem,
-  por exemplo: src="print-portfolio.png" (depois de subir o arquivo no repositório).
--->
-
 <div align="center">
 
 <img src="slide 1.svg" alt="Banner" width="100%">
@@ -113,7 +106,7 @@ Tenho curiosidade por:
 
 Site pessoal em JavaScript puro, com 6 temas, formulário de contato e lista de tarefas funcional.
 
-[🔗 Ver site](https://lgymhl.github.io/portfolio/) · [💻 Código](https://github.com/LgymHL/portfolio)
+[🔗 Ver site](https://lgymhl.github.io/Portifolio/) · [💻 Código](https://github.com/LgymHL/portfolio)
 
 </td>
 <td align="center" width="50%">
